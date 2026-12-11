@@ -78,6 +78,35 @@ enum MicroReminderDisplayMode: String, Codable, CaseIterable, Identifiable, Send
     var titleKey: String { "settings.microReminderDisplayMode.\(rawValue)" }
 }
 
+/// Which ways out the pre-break notch warning offers.
+enum BreakPostponeMode: String, Codable, CaseIterable, Identifiable, Sendable {
+    /// +1 / +5 / +15 minutes, plus dismiss (✕ and ⌥Esc).
+    case flexible
+    /// Only +1 minute; no dismiss.
+    case oneMinuteOnly
+    /// No postpone and no dismiss: the break starts on time.
+    case none
+
+    var id: Self { self }
+
+    /// Postpone durations the warning offers, in seconds.
+    var postponeOptions: [TimeInterval] {
+        switch self {
+        case .flexible: [60, 5 * 60, 15 * 60]
+        case .oneMinuteOnly: [60]
+        case .none: []
+        }
+    }
+
+    /// Whether the warning can be dismissed (skipping the break) via ✕ or ⌥Esc.
+    var allowsDismiss: Bool { self == .flexible }
+
+    init(from decoder: Decoder) throws {
+        let raw = try decoder.singleValueContainer().decode(String.self)
+        self = Self(rawValue: raw) ?? .flexible
+    }
+}
+
 enum MicroReminderCommitmentMode: String, Codable, CaseIterable, Identifiable, Sendable {
     case flexible
     case focused
@@ -357,6 +386,7 @@ struct FocusConfiguration: Codable, Equatable, Sendable {
     var showInDock: Bool
     var breakWarningEnabled: Bool
     var breakWarningLeadTime: TimeInterval
+    var breakPostponeMode: BreakPostponeMode
     var notificationPosition: NotificationPosition
     var appLanguage: AppLanguage
     var appAppearance: AppAppearance
@@ -401,6 +431,7 @@ struct FocusConfiguration: Codable, Equatable, Sendable {
         showInDock: Bool = false,
         breakWarningEnabled: Bool = true,
         breakWarningLeadTime: TimeInterval = 20,
+        breakPostponeMode: BreakPostponeMode = .flexible,
         notificationPosition: NotificationPosition = .center,
         appLanguage: AppLanguage = FocusConfiguration.defaultLanguage,
         appAppearance: AppAppearance = FocusConfiguration.defaultAppearance
@@ -444,6 +475,7 @@ struct FocusConfiguration: Codable, Equatable, Sendable {
         self.showInDock = showInDock
         self.breakWarningEnabled = breakWarningEnabled
         self.breakWarningLeadTime = min(60, max(5, (breakWarningLeadTime / 5).rounded() * 5))
+        self.breakPostponeMode = breakPostponeMode
         self.notificationPosition = notificationPosition
         self.appLanguage = appLanguage
         self.appAppearance = appAppearance
@@ -489,6 +521,7 @@ struct FocusConfiguration: Codable, Equatable, Sendable {
         case showInDock
         case breakWarningEnabled
         case breakWarningLeadTime
+        case breakPostponeMode
         case notificationPosition
         case appLanguage
         case appAppearance
@@ -550,6 +583,7 @@ struct FocusConfiguration: Codable, Equatable, Sendable {
             showInDock: value(.showInDock, fallback: defaults.showInDock),
             breakWarningEnabled: value(.breakWarningEnabled, fallback: defaults.breakWarningEnabled),
             breakWarningLeadTime: value(.breakWarningLeadTime, fallback: defaults.breakWarningLeadTime),
+            breakPostponeMode: value(.breakPostponeMode, fallback: defaults.breakPostponeMode),
             notificationPosition: value(.notificationPosition, fallback: defaults.notificationPosition),
             appLanguage: value(.appLanguage, fallback: defaults.appLanguage),
             appAppearance: value(.appAppearance, fallback: defaults.appAppearance)

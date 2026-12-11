@@ -459,7 +459,7 @@ struct SettingsSegmentButton<Selection: Equatable, Icon: View>: View {
             HStack(spacing: 5.5) {
                 icon(isSelected)
                 Text(title)
-                    .font(.system(size: 11.5, weight: isSelected ? .semibold : .regular))
+                    .font(.system(size: 11.5))
                     .lineLimit(1)
             }
             .foregroundStyle(isSelected ? Color.primary : Color.secondary)

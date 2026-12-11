@@ -14,6 +14,7 @@ struct BreakWarningView: View {
         closedHeight: 34
     )
     @ObservedObject var notchState: BreakWarningNotchState
+    var postponeMode: BreakPostponeMode = .flexible
     let onStart: () -> Void
     let onPostpone: (TimeInterval) -> Void
     let onSkip: () -> Void
@@ -106,11 +107,8 @@ struct BreakWarningView: View {
                         Color.clear
                             .frame(width: metrics.closedWidth)
 
-                        HStack(spacing: 6) {
-                            closeShortcutHint
-                            WarningCloseButton(action: onSkip)
-                        }
-                        .frame(width: metrics.wingWidth, alignment: .trailing)
+                        dismissControls
+                            .frame(width: metrics.wingWidth, alignment: .trailing)
                         .opacity(isExpanded ? 1 : 0)
                         .scaleEffect(isExpanded || reduceMotion ? 1 : 0.86, anchor: .leading)
                     }
@@ -119,16 +117,23 @@ struct BreakWarningView: View {
                         statusBadge
                         countdownLabel(timeText)
                         Spacer(minLength: 8)
-                        HStack(spacing: 6) {
-                            closeShortcutHint
-                            WarningCloseButton(action: onSkip)
-                        }
+                        dismissControls
                     }
                     .opacity(isExpanded ? 1 : 0)
                 }
             }
             .frame(height: metrics.topRowHeight)
             .allowsHitTesting(isExpanded)
+        }
+    }
+
+    @ViewBuilder
+    private var dismissControls: some View {
+        if postponeMode.allowsDismiss {
+            HStack(spacing: 6) {
+                closeShortcutHint
+                WarningCloseButton(action: onSkip)
+            }
         }
     }
 
@@ -168,14 +173,10 @@ struct BreakWarningView: View {
                 .minimumScaleFactor(0.9)
 
             HStack(spacing: 10) {
-                WarningActionButton(title: "warning.oneMinute", accent: accent) {
-                    onPostpone(60)
-                }
-                WarningActionButton(title: "warning.fiveMinutes", accent: accent) {
-                    onPostpone(5 * 60)
-                }
-                WarningActionButton(title: "warning.fifteenMinutes", accent: accent) {
-                    onPostpone(15 * 60)
+                ForEach(postponeMode.postponeOptions, id: \.self) { duration in
+                    WarningActionButton(title: Self.postponeTitle(for: duration), accent: accent) {
+                        onPostpone(duration)
+                    }
                 }
                 Spacer(minLength: 8)
                 WarningActionButton(
@@ -193,6 +194,16 @@ struct BreakWarningView: View {
         .scaleEffect(isExpanded || reduceMotion ? 1 : 0.90, anchor: .top)
         .blur(radius: isExpanded || reduceMotion ? 0 : 4)
         .allowsHitTesting(isExpanded)
+    }
+}
+
+extension BreakWarningView {
+    static func postponeTitle(for duration: TimeInterval) -> LocalizedStringKey {
+        switch duration {
+        case 60: "warning.oneMinute"
+        case 5 * 60: "warning.fiveMinutes"
+        default: "warning.fifteenMinutes"
+        }
     }
 }
 

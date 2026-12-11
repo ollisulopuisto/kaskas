@@ -365,6 +365,7 @@ final class SessionController {
         let warningSettingsChanged = configuration.breakWarningEnabled != self.configuration.breakWarningEnabled
             || configuration.breakWarningLeadTime != self.configuration.breakWarningLeadTime
             || configuration.notificationPosition != self.configuration.notificationPosition
+            || configuration.breakPostponeMode != self.configuration.breakPostponeMode
         if idleSettingsChanged { stopIdleMonitoring(at: now) }
         if warningSettingsChanged {
             breakWarningPresenter.dismiss()
@@ -507,6 +508,7 @@ final class SessionController {
             leadTime: configuration.breakWarningLeadTime,
             position: configuration.notificationPosition,
             isPreview: true,
+            postponeMode: configuration.breakPostponeMode,
             onStart: { [weak self] in
                 self?.breakWarningPresenter.dismissPreview()
                 self?.previewBreak()
@@ -626,11 +628,13 @@ final class SessionController {
     }
 
     private func skipUpcomingBreak() {
+        guard configuration.breakPostponeMode.allowsDismiss else { return }
         let effects = engine.send(.skipBreak, at: Date())
         apply(effects)
     }
 
     private func postponeBreak(by duration: TimeInterval) {
+        guard configuration.breakPostponeMode.postponeOptions.contains(duration) else { return }
         let effects = engine.send(.postponeBreak(by: duration), at: Date())
         apply(effects)
     }
@@ -825,6 +829,7 @@ final class SessionController {
                     position: configuration.notificationPosition,
                     pausedRemaining: engine.status.isTypingPaused ? sessionSnapshot.remaining : nil,
                     typingIndicatorEnabled: configuration.typingPauseIndicatorEnabled,
+                    postponeMode: configuration.breakPostponeMode,
                     onStart: { [weak self] in self?.startBreakNow() },
                     onPostpone: { [weak self] duration in self?.postponeBreak(by: duration) },
                     onSkip: { [weak self] in self?.skipUpcomingBreak() }

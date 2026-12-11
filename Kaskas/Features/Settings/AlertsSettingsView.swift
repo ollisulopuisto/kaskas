@@ -34,6 +34,7 @@ struct AlertsSettingsView: View {
                     NotificationDesktopPreview(
                         leadTime: controller.configuration.breakWarningLeadTime,
                         isEnabled: controller.configuration.breakWarningEnabled,
+                        postponeMode: controller.configuration.breakPostponeMode,
                         breakBackground: controller.configuration.breakBackground,
                         customWallpaperPath: controller.configuration.customWallpaperPath
                     )
@@ -65,6 +66,20 @@ struct AlertsSettingsView: View {
                                 inputUnit: .seconds
                             )
                         }
+                        .disabled(!controller.configuration.breakWarningEnabled)
+
+                        Divider().padding(.horizontal, SettingsPageLayout.cardInset)
+
+                        // Same row metrics as the segmented rows on the Focus page.
+                        HStack(spacing: 16) {
+                            Text("settings.breakPostponeMode")
+                                .font(.system(size: 13.5, weight: .medium))
+                            Spacer(minLength: 16)
+                            BreakPostponeModeSegmentedPicker(selection: binding(for: \.breakPostponeMode))
+                        }
+                        .frame(minHeight: 56)
+                        .padding(.horizontal, SettingsPageLayout.cardInset)
+                        .padding(.vertical, 6)
                         .disabled(!controller.configuration.breakWarningEnabled)
                     }
                     .settingsCard(cornerRadius: 16)
@@ -415,9 +430,31 @@ struct AlertsSettingsView: View {
     }
 }
 
+private struct BreakPostponeModeSegmentedPicker: View {
+    @Binding var selection: BreakPostponeMode
+
+    var body: some View {
+        SettingsSegmentContainer(accessibilityLabel: "settings.breakPostponeMode", width: 312) {
+            SettingsSegmentButton(selection: $selection, value: .flexible, title: "settings.breakPostponeMode.flexible") { _ in
+                Image(systemName: "clock.arrow.circlepath")
+                    .font(.system(size: 11.5, weight: .medium))
+            }
+            SettingsSegmentButton(selection: $selection, value: .oneMinuteOnly, title: "settings.breakPostponeMode.oneMinuteOnly") { _ in
+                Image(systemName: "goforward")
+                    .font(.system(size: 11.5, weight: .medium))
+            }
+            SettingsSegmentButton(selection: $selection, value: .none, title: "settings.breakPostponeMode.none") { _ in
+                Image(systemName: "lock")
+                    .font(.system(size: 11.5, weight: .medium))
+            }
+        }
+    }
+}
+
 private struct NotificationDesktopPreview: View {
     let leadTime: TimeInterval
     let isEnabled: Bool
+    var postponeMode: BreakPostponeMode = .flexible
     var breakBackground: BreakBackground = .emeraldAurora
     var customWallpaperPath: String? = nil
 
@@ -460,7 +497,7 @@ private struct NotificationDesktopPreview: View {
             .background(.black.opacity(0.40))
 
             if isEnabled {
-                MiniBreakWarningView(leadTime: leadTime)
+                MiniBreakWarningView(leadTime: leadTime, postponeMode: postponeMode)
             } else {
                 NotchShape(topCornerRadius: 4, bottomCornerRadius: 8)
                     .fill(.black)
@@ -494,6 +531,7 @@ private struct NotificationDesktopPreview: View {
 
 private struct MiniBreakWarningView: View {
     let leadTime: TimeInterval
+    var postponeMode: BreakPostponeMode = .flexible
     private let accent = Color(red: 1, green: 0.62, blue: 0.39)
     private let startAccent = Color(red: 0.25, green: 0.80, blue: 0.56)
     private let topCornerRadius: CGFloat = 10
@@ -528,19 +566,21 @@ private struct MiniBreakWarningView: View {
                     .frame(width: 82)
 
                 HStack(spacing: 4) {
-                    Text("⌥Esc")
-                        .font(.system(size: 7.5, weight: .medium))
-                        .foregroundStyle(.white.opacity(0.36))
+                    if postponeMode.allowsDismiss {
+                        Text("⌥Esc")
+                            .font(.system(size: 7.5, weight: .medium))
+                            .foregroundStyle(.white.opacity(0.36))
 
-                    Image(systemName: "xmark")
-                        .font(.system(size: 7, weight: .bold))
-                        .foregroundStyle(.white.opacity(0.45))
-                        .frame(width: 15, height: 15)
-                        .background(Color.white.opacity(0.06), in: Circle())
-                        .overlay {
-                            Circle()
-                                .stroke(Color.white.opacity(0.12), lineWidth: 0.5)
-                        }
+                        Image(systemName: "xmark")
+                            .font(.system(size: 7, weight: .bold))
+                            .foregroundStyle(.white.opacity(0.45))
+                            .frame(width: 15, height: 15)
+                            .background(Color.white.opacity(0.06), in: Circle())
+                            .overlay {
+                                Circle()
+                                    .stroke(Color.white.opacity(0.12), lineWidth: 0.5)
+                            }
+                    }
                 }
                 .frame(maxWidth: .infinity, alignment: .trailing)
             }
@@ -552,9 +592,9 @@ private struct MiniBreakWarningView: View {
                 .lineLimit(1)
 
             HStack(spacing: 5) {
-                miniButton("warning.oneMinute")
-                miniButton("warning.fiveMinutes")
-                miniButton("warning.fifteenMinutes")
+                ForEach(postponeMode.postponeOptions, id: \.self) { duration in
+                    miniButton(BreakWarningView.postponeTitle(for: duration))
+                }
                 Spacer(minLength: 4)
                 miniButton("warning.startNow", prominent: true)
             }

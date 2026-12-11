@@ -9,6 +9,7 @@ final class BreakWarningPresenter {
     private var presentedEndDate: Date?
     private var presentedPausedRemaining: TimeInterval?
     private var presentedTypingIndicator = true
+    private var presentedPostponeMode: BreakPostponeMode = .flexible
     private var dismissedEndDate: Date?
     private var isShowingPreview = false
     private var dismissalTask: Task<Void, Never>?
@@ -24,6 +25,7 @@ final class BreakWarningPresenter {
         isPreview: Bool = false,
         pausedRemaining: TimeInterval? = nil,
         typingIndicatorEnabled: Bool = true,
+        postponeMode: BreakPostponeMode = .flexible,
         onStart: @escaping () -> Void,
         onPostpone: @escaping (TimeInterval) -> Void,
         onSkip: @escaping () -> Void
@@ -31,7 +33,8 @@ final class BreakWarningPresenter {
         if !isPreview, dismissedEndDate == endsAt { return }
         if panel?.isVisible == true, presentedEndDate == endsAt,
            presentedPausedRemaining == pausedRemaining,
-           presentedTypingIndicator == typingIndicatorEnabled, !isPreview { return }
+           presentedTypingIndicator == typingIndicatorEnabled,
+           presentedPostponeMode == postponeMode, !isPreview { return }
         dismissalTask?.cancel()
         dismissalTask = nil
 
@@ -46,6 +49,7 @@ final class BreakWarningPresenter {
                 locale: AppLanguage.currentLocale,
                 metrics: metrics,
                 notchState: notchState,
+                postponeMode: postponeMode,
                 onStart: onStart,
                 onPostpone: onPostpone,
                 onSkip: onSkip
@@ -72,6 +76,7 @@ final class BreakWarningPresenter {
                 locale: AppLanguage.currentLocale,
                 metrics: metrics,
                 notchState: state,
+                postponeMode: postponeMode,
                 onStart: onStart,
                 onPostpone: onPostpone,
                 onSkip: onSkip
@@ -125,8 +130,13 @@ final class BreakWarningPresenter {
         presentedEndDate = endsAt
         presentedPausedRemaining = pausedRemaining
         presentedTypingIndicator = typingIndicatorEnabled
+        presentedPostponeMode = postponeMode
         isShowingPreview = isPreview
-        escapeHotKey.register(onTrigger: onSkip)
+        if postponeMode.allowsDismiss {
+            escapeHotKey.register(onTrigger: onSkip)
+        } else {
+            escapeHotKey.unregister()
+        }
         if pausedRemaining != nil {
             if typingIndicatorEnabled { cursorCountdown.showTypingPause() }
             else { cursorCountdown.dismiss() }
