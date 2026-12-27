@@ -23,6 +23,11 @@ struct LanguageSettingsTests {
         #expect(AppLanguage.japanese.localeIdentifier == "ja")
         #expect(AppLanguage.japanese.locale.identifier == "ja")
 
+        #expect(AppLanguage.finnish.rawValue == "fi")
+        #expect(AppLanguage.finnish.displayName == "Suomi")
+        #expect(AppLanguage.finnish.localeIdentifier == "fi")
+        #expect(AppLanguage.finnish.locale.identifier == "fi")
+
         #expect(AppLanguage.simplifiedChinese.rawValue == "zh-Hans")
         #expect(AppLanguage.simplifiedChinese.displayName == "简体中文")
         #expect(AppLanguage.simplifiedChinese.localeIdentifier == "zh-Hans")

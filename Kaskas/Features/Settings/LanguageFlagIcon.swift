@@ -54,6 +54,8 @@ struct LanguageFlagIcon: View {
             Color.white
         case "zh-Hans":
             Color(red: 0.87, green: 0.16, blue: 0.06)
+        case "fi":
+            Color.white
         default:
             Color.gray.opacity(0.2)
         }
@@ -76,8 +78,21 @@ struct LanguageFlagIcon: View {
                 .frame(width: 5.5, height: 5.5)
         case "zh-Hans":
             starCluster()
+        case "fi":
+            nordicCross()
         default:
             EmptyView()
+        }
+    }
+
+    private func nordicCross() -> some View {
+        ZStack {
+            Rectangle()
+                .fill(Color(red: 0.0, green: 0.33, blue: 0.65))
+                .frame(width: width * 0.22)
+            Rectangle()
+                .fill(Color(red: 0.0, green: 0.33, blue: 0.65))
+                .frame(height: height * 0.26)
         }
     }
 

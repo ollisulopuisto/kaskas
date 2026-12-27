@@ -10,6 +10,8 @@ enum MenuBarDurationFormatter {
             unit = "d"
         case "ja", "zh-Hans":
             unit = "分"
+        case "fi":
+            unit = " min"
         default:
             unit = "m"
         }
