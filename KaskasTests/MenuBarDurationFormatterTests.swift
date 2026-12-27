@@ -28,6 +28,7 @@ struct MenuBarDurationFormatterTests {
         #expect(!english.contains("hr"))
         #expect(MenuBarDurationFormatter.string(for: 25 * 60, locale: Locale(identifier: "ja_JP")) == "25分")
         #expect(MenuBarDurationFormatter.string(for: 25 * 60, locale: Locale(identifier: "zh_Hans_CN")) == "25分")
+        #expect(MenuBarDurationFormatter.string(for: 25 * 60, locale: Locale(identifier: "fi_FI")) == "25 min")
     }
 
     @Test
@@ -125,5 +126,15 @@ struct MenuBarDurationFormatterTests {
 
         let zhToday = MenuBarDurationFormatter.activeHoursResumeString(for: today, relativeTo: now, calendar: calendar, locale: Locale(identifier: "zh_Hans_CN"))
         #expect(zhToday.contains("今天") && zhToday.contains("恢复"))
+
+        let fiLocale = Locale(identifier: "fi_FI")
+        let fiToday = MenuBarDurationFormatter.activeHoursResumeString(for: today, relativeTo: now, calendar: calendar, locale: fiLocale)
+        #expect(fiToday.contains("Jatkuu") && fiToday.contains("tänään") && fiToday.contains("klo"))
+
+        let fiTomorrow = MenuBarDurationFormatter.activeHoursResumeString(for: tomorrow, relativeTo: now, calendar: calendar, locale: fiLocale)
+        #expect(fiTomorrow.contains("Jatkuu") && fiTomorrow.contains("huomenna") && fiTomorrow.contains("klo"))
+
+        let fiFuture = MenuBarDurationFormatter.activeHoursResumeString(for: futureDay, relativeTo: now, calendar: calendar, locale: fiLocale)
+        #expect(fiFuture.contains("Jatkuu") && fiFuture.contains("perjantaina") && fiFuture.contains("klo"))
     }
 }

@@ -625,7 +625,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Siirry pois näytöltä, lepää silmiä ja mieltä."
+            "value" : "Siirry pois näytöltä ja lepuuta silmiäsi ja mieltäsi."
           }
         },
         "ja" : {
@@ -2233,7 +2233,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Päivän yhteensä"
+            "value" : "Päivässä yhteensä"
           }
         },
         "ja" : {
@@ -3339,7 +3339,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tämä ja eilinen samalla aikajanalla"
+            "value" : "Tänään ja eilen samalla aikajanalla"
           }
         },
         "ja" : {
@@ -3479,7 +3479,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tällä viikolla"
+            "value" : "Tämä viikko"
           }
         },
         "ja" : {
@@ -3514,7 +3514,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Viikon yhteensä"
+            "value" : "Viikossa yhteensä"
           }
         },
         "ja" : {
@@ -3619,7 +3619,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Eilisen yhteensä"
+            "value" : "Eilen yhteensä"
           }
         },
         "ja" : {
@@ -3931,7 +3931,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kaikki historia ja istuntojen muistiinpanot poistetaan pysyvästi. Tätä ei voi kumota. Nykyinen keskittymisjakso alkaa alusta."
+            "value" : "Koko historia ja istuntojen muistiinpanot poistetaan pysyvästi. Tätä ei voi kumota. Nykyinen keskittymisjakso alkaa alusta."
           }
         },
         "ja" : {
@@ -5237,7 +5237,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kutistettu"
+            "value" : "Supistettu"
           }
         },
         "ja" : {
@@ -5342,7 +5342,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Näissä sovelluksissa vietetty aika jätetään opiskelutilastoista ja istunnoista, myös aiemmista raporteista."
+            "value" : "Näissä sovelluksissa vietetty aika jätetään pois opiskelutilastoista ja istunnoista, myös aiemmista raporteista."
           }
         },
         "ja" : {
@@ -7559,7 +7559,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lepää silmiä ja rentouta hartiat."
+            "value" : "Lepuuta silmiäsi ja rentouta hartiasi."
           }
         },
         "ja" : {
@@ -9026,7 +9026,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bioluminoiva valtameri"
+            "value" : "Bioluminesoiva valtameri"
           }
         },
         "ja" : {
@@ -9936,7 +9936,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Toista valittu ääni kerran, kun tauko on suoritettu"
+            "value" : "Toista valittu ääni kerran, kun tauko päättyy"
           }
         },
         "ja" : {
@@ -10425,7 +10425,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Näytä sovellus myös Dockissa sen ollessa käynnissä. Kun asetus on pois, sovellus toimii vain valikkorivillä."
+            "value" : "Näytä sovellus myös Dockissa sen ollessa käynnissä. Kun asetus on pois päältä, sovellus toimii vain valikkorivillä."
           }
         },
         "ja" : {
@@ -10842,7 +10842,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Keskeytä keskittymisajastin, kun poistut Macilta."
+            "value" : "Keskeytä keskittymisajastin, kun poistut Maciltasi."
           }
         },
         "ja" : {
@@ -10982,7 +10982,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kuinka kauan ilman toimintaa ennen kuin joutilaisuus tunnistetaan"
+            "value" : "Aika ilman toimintaa ennen joutilaisuuden tunnistamista"
           }
         },
         "ja" : {
@@ -12907,7 +12907,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sulje maskottimuistutus painikkeella Ohita tai Esc."
+            "value" : "Sulje maskottimuistutus Ohita-painikkeella tai Esc-näppäimellä."
           }
         },
         "ja" : {
@@ -13292,7 +13292,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tunnistettu mikrofonin toiminnasta"
+            "value" : "Tunnistetaan mikrofonin käytön perusteella"
           }
         },
         "ja" : {
@@ -13362,7 +13362,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Keskeytä tauot, kun mikrofonisi tai kamera on käytössä."
+            "value" : "Keskeytä tauot, kun mikrofoni tai kamera on käytössä."
           }
         },
         "ja" : {
@@ -13572,7 +13572,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Valitse, milloin muistutukset keskeytetään. Vie hiiri kellon päälle esikatsellaksesi kohdistintehostetta."
+            "value" : "Valitse, milloin muistutukset keskeytetään. Vie osoitin kellokuvakkeen päälle, niin näet kohdistintehosteen esikatselun."
           }
         },
         "ja" : {
@@ -13780,7 +13780,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tunnistaa videotoiston etualalla olevissa Safarissa, Chromessa, Edgessä, Bravessa, Arcissa, Operassa ja Chromiumissa. Pelkkä äänentoisto ei keskeytä. Safarin videot, jotka eivät lähetä näytön nukkumissignaalia (kuten loopitetut Shorts-videot), ja muut soittimet jäävät toistaiseksi tunnistuksen ulkopuolelle."
+            "value" : "Tunnistaa videotoiston etualalla (Safari, Chrome, Edge, Brave, Arc, Opera ja Chromium). Pelkkä äänentoisto ei keskeytä. Safarin videot, jotka eivät estä näytön lepotilaa (kuten silmukassa pyörivät Shorts-videot), ja muut soittimet jäävät toistaiseksi tunnistuksen ulkopuolelle."
           }
         },
         "ja" : {
@@ -15354,7 +15354,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Päivittäin"
+            "value" : "Päivä"
           }
         },
         "ja" : {
@@ -15424,7 +15424,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Milloin keskittyit päivän aikana"
+            "value" : "Milloin keskityit päivän aikana"
           }
         },
         "ja" : {
@@ -15739,7 +15739,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ensi vuosi"
+            "value" : "Seuraava vuosi"
           }
         },
         "ja" : {
@@ -15809,7 +15809,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Viikoittain"
+            "value" : "Viikko"
           }
         },
         "ja" : {
@@ -15844,7 +15844,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kuukausittain"
+            "value" : "Kuukausi"
           }
         },
         "ja" : {
@@ -15879,7 +15879,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vuosittain"
+            "value" : "Vuosi"
           }
         },
         "ja" : {
@@ -16782,7 +16782,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kutista kaikki"
+            "value" : "Supista kaikki"
           }
         },
         "ja" : {
@@ -17196,7 +17196,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Siirry pois näytöltä ja lepää silmiäsi"
+            "value" : "Siirry pois näytöltä ja lepuuta silmiäsi"
           }
         },
         "ja" : {

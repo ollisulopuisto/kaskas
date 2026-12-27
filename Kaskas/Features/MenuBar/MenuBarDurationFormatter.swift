@@ -65,6 +65,7 @@ enum MenuBarDurationFormatter {
             case "tr": dayLabel = "Bugün"
             case "ja": dayLabel = "今日"
             case "zh-Hans": dayLabel = "今天"
+            case "fi": dayLabel = "tänään"
             default: dayLabel = "today"
             }
         } else if dayDiff == 1 {
@@ -72,8 +73,21 @@ enum MenuBarDurationFormatter {
             case "tr": dayLabel = "Yarın"
             case "ja": dayLabel = "明日"
             case "zh-Hans": dayLabel = "明天"
+            case "fi": dayLabel = "huomenna"
             default: dayLabel = "tomorrow"
             }
+        } else if lang == "fi" {
+            let finnishWeekdays = [
+                1: "sunnuntaina",
+                2: "maanantaina",
+                3: "tiistaina",
+                4: "keskiviikkona",
+                5: "torstaina",
+                6: "perjantaina",
+                7: "lauantaina"
+            ]
+            dayLabel = finnishWeekdays[cal.component(.weekday, from: next)]
+                ?? next.formatted(.dateTime.weekday(.wide).locale(locale))
         } else {
             dayLabel = next.formatted(.dateTime.weekday(.wide).locale(locale))
         }
@@ -87,6 +101,8 @@ enum MenuBarDurationFormatter {
             return "\(dayLabel) \(timeLabel) に再開"
         case "zh-Hans":
             return "将于\(dayLabel) \(timeLabel)恢复"
+        case "fi":
+            return "Jatkuu \(dayLabel) klo \(timeLabel)"
         default:
             return "Resumes \(dayLabel) at \(timeLabel)"
         }
