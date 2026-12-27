@@ -12,6 +12,12 @@
             "value" : " "
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : " "
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -40,6 +46,12 @@
             "value" : "Are you sure you want to delete the \"%@\" category?"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Haluatko varmasti poistaa luokan \"%@\"?"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -57,6 +69,12 @@
     "%@ – %@" : {
       "localizations" : {
         "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ – %2$@"
+          }
+        },
+        "fi" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "%1$@ – %2$@"
@@ -91,6 +109,12 @@
             "value" : "Defined in %@ category"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Määritetty luokassa %@"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -113,6 +137,12 @@
             "value" : "%lld"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -129,6 +159,12 @@
     },
     "%lld / %lld" : {
       "localizations" : {
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld / %2$lld"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "new",
@@ -141,6 +177,12 @@
       "extractionState" : "stale",
       "localizations" : {
         "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld min"
+          }
+        },
+        "fi" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "%lld min"
@@ -166,6 +208,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Every %lld breaks"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Joka %lld. tauko"
           }
         },
         "ja" : {
@@ -206,6 +254,24 @@
             }
           }
         },
+        "fi" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld sovellus"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld sovellusta"
+                }
+              }
+            }
+          }
+        },
         "ja" : {
           "variations" : {
             "plural" : {
@@ -240,6 +306,12 @@
             "value" : "%lld apps saved"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld sovellusta tallennettu"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -262,6 +334,12 @@
             "value" : "%lld apps selected"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld sovellusta valittu"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -282,6 +360,12 @@
     "•" : {
       "localizations" : {
         "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "•"
+          }
+        },
+        "fi" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "•"
@@ -317,6 +401,12 @@
       "extractionState" : "stale",
       "localizations" : {
         "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "00:20"
+          }
+        },
+        "fi" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "00:20"
@@ -363,6 +453,12 @@
             "value" : "Kaskas"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kaskas"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -392,6 +488,12 @@
             "value" : "Target Category"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kohdeluokka"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -413,6 +515,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "You can change the background later in Settings."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Voit vaihtaa taustan myöhemmin asetuksissa."
           }
         },
         "ja" : {
@@ -444,6 +552,12 @@
             "value" : "Finish Break"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lopeta tauko"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -471,6 +585,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Lock Screen"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lukitse näyttö"
           }
         },
         "ja" : {
@@ -502,6 +622,12 @@
             "value" : "Step away from the screen, rest your eyes and mind."
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Siirry pois näytöltä, lepää silmiä ja mieltä."
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -529,6 +655,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "PRESS:"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PAINA:"
           }
         },
         "ja" : {
@@ -560,6 +692,12 @@
             "value" : "Remaining break time"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Taukoa jäljellä"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -587,6 +725,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Skip"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ohita"
           }
         },
         "ja" : {
@@ -618,6 +762,12 @@
             "value" : "Snooze"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lykkää"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -645,6 +795,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Look away and rest"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Katso muualle ja lepää"
           }
         },
         "ja" : {
@@ -676,6 +832,12 @@
             "value" : "TO SKIP"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "OHITTAAKSESI"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -704,6 +866,12 @@
             "value" : "No applications defined in this category."
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tässä luokassa ei ole sovelluksia."
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -724,6 +892,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "All applications in this category will be moved to the 'Other' category."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kaikki tämän luokan sovellukset siirretään luokkaan Muut."
           }
         },
         "ja" : {
@@ -749,6 +923,12 @@
             "value" : "Add app to this category"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lisää sovellus tähän luokkaan"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -770,6 +950,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Edit this category"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Muokkaa tätä luokkaa"
           }
         },
         "ja" : {
@@ -795,6 +981,12 @@
             "value" : "Delete this category"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Poista tämä luokka"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -816,6 +1008,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Add"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lisää"
           }
         },
         "ja" : {
@@ -847,6 +1045,12 @@
             "value" : "Assign"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Määritä"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -874,6 +1078,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Close"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sulje"
           }
         },
         "ja" : {
@@ -905,6 +1115,12 @@
             "value" : "Delete"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Poista"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -932,6 +1148,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Delete Category"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Poista luokka"
           }
         },
         "ja" : {
@@ -963,6 +1185,12 @@
             "value" : "Edit Category"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Muokkaa luokkaa"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -990,6 +1218,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Reset"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Palauta"
           }
         },
         "ja" : {
@@ -1021,6 +1255,12 @@
             "value" : "Restore Defaults"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Palauta oletukset"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1048,6 +1288,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Add Apps"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lisää sovelluksia"
           }
         },
         "ja" : {
@@ -1079,6 +1325,12 @@
             "value" : "New Category"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uusi luokka"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1106,6 +1358,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Music"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Musiikki"
           }
         },
         "ja" : {
@@ -1137,6 +1395,12 @@
             "value" : "Microsoft Teams (New)"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Microsoft Teams (uusi)"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1164,6 +1428,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Choose a Category"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Valitse luokka"
           }
         },
         "ja" : {
@@ -1195,6 +1465,12 @@
             "value" : "Choose Icon"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Valitse kuvake"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1222,6 +1498,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "New Category"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uusi luokka"
           }
         },
         "ja" : {
@@ -1253,6 +1535,12 @@
             "value" : "Remove Custom Assignment"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Poista mukautettu määritys"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1280,6 +1568,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Remove Rule"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Poista sääntö"
           }
         },
         "ja" : {
@@ -1311,6 +1605,12 @@
             "value" : "Application information unavailable"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sovelluksen tietoja ei ole saatavilla"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1340,6 +1640,12 @@
             "value" : "Archived category"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Arkistoitu luokka"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1366,6 +1672,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "No study time in this period."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tällä jaksolla ei ole opiskeluaikaa."
           }
         },
         "ja" : {
@@ -1397,6 +1709,12 @@
             "value" : "Other categories"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Muut luokat"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1423,6 +1741,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Category history could not be saved. Study tracking continues."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Luokkien historiaa ei voitu tallentaa. Opiskelun seuranta jatkuu."
           }
         },
         "ja" : {
@@ -1453,6 +1777,12 @@
             "value" : "Study time by active application"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opiskeluaika sovelluksittain"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1479,6 +1809,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Category Breakdown"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erittely luokittain"
           }
         },
         "ja" : {
@@ -1510,6 +1846,12 @@
             "value" : "Uncategorized"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Luokittelematon"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1537,6 +1879,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Browsing"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Selailu"
           }
         },
         "ja" : {
@@ -1568,6 +1916,12 @@
             "value" : "Coding"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Koodaus"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1595,6 +1949,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Communication"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Viestintä"
           }
         },
         "ja" : {
@@ -1626,6 +1986,12 @@
             "value" : "Design"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Suunnittelu"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1653,6 +2019,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Entertainment"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Viihde"
           }
         },
         "ja" : {
@@ -1684,6 +2056,12 @@
             "value" : "Other"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Muut"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1711,6 +2089,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Productivity"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tuottavuus"
           }
         },
         "ja" : {
@@ -1742,6 +2126,12 @@
             "value" : "Writing"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kirjoittaminen"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1769,6 +2159,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Previous day"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Edellinen päivä"
           }
         },
         "ja" : {
@@ -1800,6 +2196,12 @@
             "value" : "Selected day"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Valittu päivä"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1828,6 +2230,12 @@
             "value" : "Daily total"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Päivän yhteensä"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1852,6 +2260,12 @@
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "<1 min"
+          }
+        },
+        "fi" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "<1 min"
@@ -1885,6 +2299,12 @@
             "value" : "Today"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tänään"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1913,6 +2333,12 @@
             "value" : "Cancel"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Peruuta"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1939,6 +2365,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Category"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Luokka"
           }
         },
         "ja" : {
@@ -1970,6 +2402,12 @@
             "value" : "Automatic"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Automaattinen"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1997,6 +2435,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Collecting activity. There is not enough time to determine a category yet."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kerätään tietoja. Aikaa ei ole vielä tarpeeksi luokan määrittämiseen."
           }
         },
         "ja" : {
@@ -2028,6 +2472,12 @@
             "value" : "Custom label"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Oma nimi"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2055,6 +2505,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Session category breakdown"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Istunnon erittely luokittain"
           }
         },
         "ja" : {
@@ -2086,6 +2542,12 @@
             "value" : "Category was automatically determined based on the apps you used."
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Luokka määritettiin automaattisesti käyttämiesi sovellusten perusteella."
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2113,6 +2575,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "There is not enough categorized activity to determine a category."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Luokiteltua toimintaa ei ole tarpeeksi luokan määrittämiseen."
           }
         },
         "ja" : {
@@ -2144,6 +2612,12 @@
             "value" : "Manually selected"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Valittu käsin"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2171,6 +2645,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Mixed"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sekalainen"
           }
         },
         "ja" : {
@@ -2202,6 +2682,12 @@
             "value" : "Automatic · No category clearly dominates this session."
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Automaattinen · Mikään luokka ei selvästi hallitse tätä istuntoa."
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2229,6 +2715,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "This session is ongoing; its automatic category may change as you work."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Istunto on kesken; sen automaattinen luokka voi muuttua työskentelyn aikana."
           }
         },
         "ja" : {
@@ -2260,6 +2752,12 @@
             "value" : "Automatic · %@ of focused time"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Automaattinen · %@ keskittymisajasta"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2287,6 +2785,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Undetermined"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Määrittämätön"
           }
         },
         "ja" : {
@@ -2317,6 +2821,12 @@
             "value" : "Study Session"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opiskeluistunto"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2343,6 +2853,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Note"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Muistiinpano"
           }
         },
         "ja" : {
@@ -2373,6 +2889,12 @@
             "value" : "Now"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nyt"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2399,6 +2921,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Save"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tallenna"
           }
         },
         "ja" : {
@@ -2429,6 +2957,12 @@
             "value" : "No study sessions today."
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ei opiskeluistuntoja tänään."
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2455,6 +2989,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "No study sessions for the selected day."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ei opiskeluistuntoja valittuna päivänä."
           }
         },
         "ja" : {
@@ -2485,6 +3025,12 @@
             "value" : "No study sessions this week."
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ei opiskeluistuntoja tällä viikolla."
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2511,6 +3057,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Only short sessions today."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tänään vain lyhyitä istuntoja."
           }
         },
         "ja" : {
@@ -2541,6 +3093,12 @@
             "value" : "Only short sessions for the selected day."
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Valittuna päivänä vain lyhyitä istuntoja."
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2567,6 +3125,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Only short sessions this week."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tällä viikolla vain lyhyitä istuntoja."
           }
         },
         "ja" : {
@@ -2598,6 +3162,12 @@
             "value" : "Today's records"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tämän päivän merkinnät"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2625,6 +3195,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Selected day's records"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Valitun päivän merkinnät"
           }
         },
         "ja" : {
@@ -2656,6 +3232,12 @@
             "value" : "This week's records"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tämän viikon merkinnät"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2682,6 +3264,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Study Sessions"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opiskeluistunnot"
           }
         },
         "ja" : {
@@ -2713,6 +3301,12 @@
             "value" : "A quick look at your study rhythm"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pikakatsaus opiskelurytmiisi"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2740,6 +3334,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Today and yesterday, on the same timeline"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tämä ja eilinen samalla aikajanalla"
           }
         },
         "ja" : {
@@ -2771,6 +3371,12 @@
             "value" : "Study hours"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opiskelutunnit"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2798,6 +3404,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Today"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tänään"
           }
         },
         "ja" : {
@@ -2829,6 +3441,12 @@
             "value" : "Daily study time"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Päivittäinen opiskeluaika"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2856,6 +3474,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "This week"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tällä viikolla"
           }
         },
         "ja" : {
@@ -2887,6 +3511,12 @@
             "value" : "Weekly total"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Viikon yhteensä"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2914,6 +3544,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Yesterday"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eilen"
           }
         },
         "ja" : {
@@ -2945,6 +3581,12 @@
             "value" : "Yesterday up to this hour"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eilinen tähän tuntiin asti"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2974,6 +3616,12 @@
             "value" : "Yesterday total"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eilisen yhteensä"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3000,6 +3648,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Day"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Päivä"
           }
         },
         "ja" : {
@@ -3031,6 +3685,12 @@
             "value" : "Complete Break"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Suorita tauko"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3058,6 +3718,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Start Break Now"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aloita tauko nyt"
           }
         },
         "ja" : {
@@ -3089,6 +3755,12 @@
             "value" : "Toggle Pause"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keskeytä tai jatka"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3116,6 +3788,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Test features, triggers, and inspect session state in real time."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Testaa toimintoja ja laukaisimia ja seuraa istunnon tilaa reaaliajassa."
           }
         },
         "ja" : {
@@ -3147,6 +3825,12 @@
             "value" : "Developer Mode Active"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kehittäjätila käytössä"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3174,6 +3858,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Dismiss All Previews"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sulje kaikki esikatselut"
           }
         },
         "ja" : {
@@ -3204,6 +3894,12 @@
             "value" : "Cancel"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Peruuta"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3230,6 +3926,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "All history and session notes will be permanently deleted. This cannot be undone. The current focus cycle will restart."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kaikki historia ja istuntojen muistiinpanot poistetaan pysyvästi. Tätä ei voi kumota. Nykyinen keskittymisjakso alkaa alusta."
           }
         },
         "ja" : {
@@ -3260,6 +3962,12 @@
             "value" : "Delete all records?"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Poistetaanko kaikki merkinnät?"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3286,6 +3994,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Delete records"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Poista merkinnät"
           }
         },
         "ja" : {
@@ -3316,6 +4030,12 @@
             "value" : "Records deleted."
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Merkinnät poistettu."
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3342,6 +4062,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Delete study, break and app usage history, including session notes. Your settings and category rules are kept."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Poista opiskelu-, tauko- ja sovelluskäytön historia sekä istuntojen muistiinpanot. Asetukset ja luokkasäännöt säilyvät."
           }
         },
         "ja" : {
@@ -3372,6 +4098,12 @@
             "value" : "The records could not be deleted. Please try again."
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Merkintöjä ei voitu poistaa. Yritä uudelleen."
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3400,6 +4132,12 @@
             "value" : "Could not delete records"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Merkintöjen poisto ei onnistunut"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3423,6 +4161,12 @@
     "developer.history.ok" : {
       "localizations" : {
         "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "OK"
+          }
+        },
+        "fi" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "OK"
@@ -3457,6 +4201,12 @@
             "value" : "Breaks Today"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tauot tänään"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3484,6 +4234,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Session Phase"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Istunnon vaihe"
           }
         },
         "ja" : {
@@ -3515,6 +4271,12 @@
             "value" : "Time Remaining"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aikaa jäljellä"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3542,6 +4304,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Focusing"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keskittyminen"
           }
         },
         "ja" : {
@@ -3573,6 +4341,12 @@
             "value" : "On Break"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tauolla"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3600,6 +4374,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Preview Break Screen (20s)"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Esikatsele taukonäyttöä (20 s)"
           }
         },
         "ja" : {
@@ -3631,6 +4411,12 @@
             "value" : "Preview Break Warning"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Esikatsele taukoilmoitusta"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3658,6 +4444,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Preview Micro-Break (20-20-20)"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Esikatsele mikrotaukoa (20-20-20)"
           }
         },
         "ja" : {
@@ -3689,6 +4481,12 @@
             "value" : "Preview Auto-Pause Badge (Meeting / Video)"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Esikatsele automaattisen tauon merkkiä (kokous / video)"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3716,6 +4514,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Preview Typing Pause Badge"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Esikatsele kirjoitustauon merkkiä"
           }
         },
         "ja" : {
@@ -3747,6 +4551,12 @@
             "value" : "Live Diagnostics"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reaaliaikainen diagnostiikka"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3773,6 +4583,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "History"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Historia"
           }
         },
         "ja" : {
@@ -3804,6 +4620,12 @@
             "value" : "Interactive Previews"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vuorovaikutteiset esikatselut"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3831,6 +4653,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Session Actions"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Istunnon toiminnot"
           }
         },
         "ja" : {
@@ -3862,6 +4690,12 @@
             "value" : "Status"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tila"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3889,6 +4723,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Time Machine & Speed"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aikakone ja nopeus"
           }
         },
         "ja" : {
@@ -3920,6 +4760,12 @@
             "value" : "Fast Forward & Jump"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kelaa eteenpäin ja siirry"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3947,6 +4793,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "+1 Day"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "+1 päivä"
           }
         },
         "ja" : {
@@ -3978,6 +4830,12 @@
             "value" : "+1 Hour"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "+1 tunti"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4005,6 +4863,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "+5 Min"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "+5 min"
           }
         },
         "ja" : {
@@ -4036,6 +4900,12 @@
             "value" : "Reset"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Palauta"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4063,6 +4933,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Clock Speed"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kellon nopeus"
           }
         },
         "ja" : {
@@ -4094,6 +4970,12 @@
             "value" : "Turn Off"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kytke pois"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4120,6 +5002,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Hide Others"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kätke muut"
           }
         },
         "ja" : {
@@ -4150,6 +5038,12 @@
             "value" : "Edit"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Muokkaa"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4178,6 +5072,12 @@
             "value" : "All custom application rules you added will be removed and restored to system defaults."
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kaikki lisäämäsi mukautetut sovellussäännöt poistetaan ja palautetaan järjestelmän oletuksiin."
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4196,6 +5096,12 @@
       "extractionState" : "stale",
       "localizations" : {
         "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "esc"
+          }
+        },
+        "fi" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "esc"
@@ -4229,6 +5135,12 @@
             "value" : "No matching applications found"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ei vastaavia sovelluksia"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4250,6 +5162,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "About Excluded Apps"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tietoa pois jätetyistä sovelluksista"
           }
         },
         "ja" : {
@@ -4281,6 +5199,12 @@
             "value" : "Add Apps"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lisää sovelluksia"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4308,6 +5232,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Collapsed"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kutistettu"
           }
         },
         "ja" : {
@@ -4339,6 +5269,12 @@
             "value" : "Exclude"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jätä pois"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4366,6 +5302,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Expanded"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Laajennettu"
           }
         },
         "ja" : {
@@ -4397,6 +5339,12 @@
             "value" : "Time spent in these apps is excluded from study statistics and sessions, including past reports."
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Näissä sovelluksissa vietetty aika jätetään opiskelutilastoista ja istunnoista, myös aiemmista raporteista."
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4424,6 +5372,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Include Again"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ota uudelleen mukaan"
           }
         },
         "ja" : {
@@ -4455,6 +5409,12 @@
             "value" : "No matching applications"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ei vastaavia sovelluksia"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4482,6 +5442,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Excluded Apps"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pois jätetyt sovellukset"
           }
         },
         "ja" : {
@@ -4512,6 +5478,12 @@
             "value" : "Undo"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kumoa"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4540,6 +5512,12 @@
             "value" : "Every break"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Joka tauko"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4562,6 +5540,12 @@
             "value" : "No applications found"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ei sovelluksia"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4582,6 +5566,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Hour"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tunti"
           }
         },
         "ja" : {
@@ -4612,6 +5602,12 @@
             "value" : "Hour end"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tunnin loppu"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4638,6 +5634,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Hour start"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tunnin alku"
           }
         },
         "ja" : {
@@ -4668,6 +5670,12 @@
             "value" : "Hours"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tunnit"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4696,6 +5704,12 @@
             "value" : "Search icon"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hae kuvaketta"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4717,6 +5731,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Change icon"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vaihda kuvake"
           }
         },
         "ja" : {
@@ -4741,6 +5761,12 @@
             "value" : "Cancel"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Peruuta"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4761,6 +5787,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Close"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sulje"
           }
         },
         "ja" : {
@@ -4791,6 +5823,12 @@
             "value" : "About Kaskas"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tietoa Kaskaksesta"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4817,6 +5855,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Hide Kaskas"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kätke Kaskas"
           }
         },
         "ja" : {
@@ -4847,6 +5891,12 @@
             "value" : "Category"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Luokka"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4867,6 +5917,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Category name"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Luokan nimi"
           }
         },
         "ja" : {
@@ -4892,6 +5948,12 @@
             "value" : "Add Category"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lisää luokka"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4913,6 +5975,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Save Category"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tallenna luokka"
           }
         },
         "ja" : {
@@ -4938,6 +6006,12 @@
             "value" : "Delete Category"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Poista luokka"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4960,6 +6034,12 @@
             "value" : "Save"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tallenna"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4980,6 +6060,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Cut"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Leikkaa"
           }
         },
         "ja" : {
@@ -5008,6 +6094,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Copy"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kopioi"
           }
         },
         "ja" : {
@@ -5039,6 +6131,12 @@
             "value" : "Add Rule"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lisää sääntö"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5060,6 +6158,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Update Rule"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Päivitä sääntö"
           }
         },
         "ja" : {
@@ -5085,6 +6189,12 @@
             "value" : "Save Rule"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tallenna sääntö"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5106,6 +6216,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Select an app on your Mac and set its focus category."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Valitse Macistasi sovellus ja aseta sen keskittymisluokka."
           }
         },
         "ja" : {
@@ -5131,6 +6247,12 @@
             "value" : "Select apps on your Mac and choose a shared category."
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Valitse Macistasi sovelluksia ja valitse niille yhteinen luokka."
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5152,6 +6274,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Active"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Käytössä"
           }
         },
         "ja" : {
@@ -5183,6 +6311,12 @@
             "value" : "Outside active hours"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aktiivisten tuntien ulkopuolella"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5210,6 +6344,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Reminders paused"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Muistutukset keskeytetty"
           }
         },
         "ja" : {
@@ -5241,6 +6381,12 @@
             "value" : "Working hours settings"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Työaikojen asetukset"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5268,6 +6414,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "at"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "klo"
           }
         },
         "ja" : {
@@ -5299,6 +6451,12 @@
             "value" : "IDLE"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "JOUTILAANA"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5326,6 +6484,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "LONG BREAK"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PITKÄ TAUKO"
           }
         },
         "ja" : {
@@ -5357,6 +6521,12 @@
             "value" : "PAUSED"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "KESKEYTETTY"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5384,6 +6554,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "IN A MEETING"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "KOKOUKSESSA"
           }
         },
         "ja" : {
@@ -5415,6 +6591,12 @@
             "value" : "ON BREAK"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "TAUOLLA"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5442,6 +6624,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "OFF"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "POIS"
           }
         },
         "ja" : {
@@ -5473,6 +6661,12 @@
             "value" : "SHORT BREAK"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LYHYT TAUKO"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5500,6 +6694,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Watching video"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Katselee videota"
           }
         },
         "ja" : {
@@ -5531,6 +6731,12 @@
             "value" : "Break"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tauko"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5558,6 +6764,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "breaks taken"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "pidettyä taukoa"
           }
         },
         "ja" : {
@@ -5589,6 +6801,12 @@
             "value" : "Finish Break"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lopeta tauko"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5616,6 +6834,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Could not save break history. Will retry."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Taukojen historiaa ei voitu tallentaa. Yritetään uudelleen."
           }
         },
         "ja" : {
@@ -5647,6 +6871,12 @@
             "value" : "Turn off automatic pause for this session"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Poista automaattinen tauko käytöstä tässä istunnossa"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5674,6 +6904,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Kaskas paused"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kaskas keskeytetty"
           }
         },
         "ja" : {
@@ -5705,6 +6941,12 @@
             "value" : "Postponed during meeting"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lykätty kokouksen ajaksi"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5732,6 +6974,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Next Break"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Seuraava tauko"
           }
         },
         "ja" : {
@@ -5763,6 +7011,12 @@
             "value" : "Pause Kaskas"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keskeytä Kaskas"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5790,6 +7044,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Quit Kaskas"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lopeta Kaskas"
           }
         },
         "ja" : {
@@ -5821,6 +7081,12 @@
             "value" : "Ready to focus"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Valmis keskittymään"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5848,6 +7114,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Time remaining"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aikaa jäljellä"
           }
         },
         "ja" : {
@@ -5879,6 +7151,12 @@
             "value" : "Resume Kaskas"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jatka Kaskasta"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5906,6 +7184,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "screen time"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ruutuaika"
           }
         },
         "ja" : {
@@ -5937,6 +7221,12 @@
             "value" : "Settings"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Asetukset"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5964,6 +7254,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Snooze Break"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lykkää taukoa"
           }
         },
         "ja" : {
@@ -5995,6 +7291,12 @@
             "value" : "Start Break Now"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aloita tauko nyt"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6022,6 +7324,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Today"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tänään"
           }
         },
         "ja" : {
@@ -6053,6 +7361,12 @@
             "value" : "Current: %@"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nykyinen: %@"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6073,6 +7387,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Minutes"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Minuuttia"
           }
         },
         "ja" : {
@@ -6103,6 +7423,12 @@
             "value" : "Create a custom focus category."
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Luo oma keskittymisluokka."
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6123,6 +7449,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Window"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ikkuna"
           }
         },
         "ja" : {
@@ -6154,6 +7486,12 @@
             "value" : "To protect your data, Kaskas was not started. Please reopen the application."
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tietojesi suojaamiseksi Kaskasta ei käynnistetty. Avaa sovellus uudelleen."
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6181,6 +7519,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Could not open break history"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Taukojen historiaa ei voitu avata"
           }
         },
         "ja" : {
@@ -6212,6 +7556,12 @@
             "value" : "Rest your eyes and relax your shoulders."
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lepää silmiä ja rentouta hartiat."
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6239,6 +7589,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Skip"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ohita"
           }
         },
         "ja" : {
@@ -6270,6 +7626,12 @@
             "value" : "Take a breath"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hengitä"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6298,6 +7660,12 @@
             "value" : "Choose"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Valitse"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6324,6 +7692,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Series"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sarja"
           }
         },
         "ja" : {
@@ -6355,6 +7729,12 @@
             "value" : "Active days"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aktiiviset päivät"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6382,6 +7762,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Days when Kaskas sends reminders"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Päivät, joina Kaskas lähettää muistutuksia"
           }
         },
         "ja" : {
@@ -6413,6 +7799,12 @@
             "value" : "Choose when break reminders are active"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Valitse, milloin taukomuistutukset ovat käytössä"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6440,6 +7832,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "End time"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Päättymisaika"
           }
         },
         "ja" : {
@@ -6471,6 +7869,12 @@
             "value" : "Choose different start and end times. This change has not been saved."
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Valitse eri alku- ja päättymisajat. Muutosta ei ole tallennettu."
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6498,6 +7902,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Ends the next day. Selected days determine when each interval starts."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Päättyy seuraavana päivänä. Valitut päivät määräävät, milloin kukin jakso alkaa."
           }
         },
         "ja" : {
@@ -6529,6 +7939,12 @@
             "value" : "Also pause tracking outside active hours"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keskeytä seuranta myös aktiivisten tuntien ulkopuolella"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6556,6 +7972,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Stop recording study and app usage time outside these hours"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lopeta opiskelu- ja sovelluskäytön ajan tallentaminen näiden tuntien ulkopuolella"
           }
         },
         "ja" : {
@@ -6587,6 +8009,12 @@
             "value" : "Start time"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alkamisaika"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6614,6 +8042,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Active Hours"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aktiiviset tunnit"
           }
         },
         "ja" : {
@@ -6645,6 +8079,12 @@
             "value" : "Break alert"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Taukoilmoitus"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6672,6 +8112,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Notifies you shortly before a break starts"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ilmoittaa hieman ennen tauon alkua"
           }
         },
         "ja" : {
@@ -6703,6 +8149,12 @@
             "value" : "Center"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keskellä"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6730,6 +8182,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Lead time"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ennakkoaika"
           }
         },
         "ja" : {
@@ -6761,6 +8219,12 @@
             "value" : "How long before the break the alert appears"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kuinka kauan ennen taukoa ilmoitus näkyy"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6788,6 +8252,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Left"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vasemmalla"
           }
         },
         "ja" : {
@@ -6819,6 +8289,12 @@
             "value" : "Notification Settings"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ilmoitusasetukset"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6846,6 +8322,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Adjust lead time and position of break alerts"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Säädä taukoilmoitusten ennakkoaikaa ja sijaintia"
           }
         },
         "ja" : {
@@ -6877,6 +8359,12 @@
             "value" : "Position"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sijainti"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6904,6 +8392,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Where the break warning appears on the screen"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Missä kohtaa näyttöä taukoilmoitus näkyy"
           }
         },
         "ja" : {
@@ -6935,6 +8429,12 @@
             "value" : "Preview"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Esikatsele"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6962,6 +8462,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Right"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Oikealla"
           }
         },
         "ja" : {
@@ -6993,6 +8499,12 @@
             "value" : "Customize reminders and gentle alerts"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mukauta muistutuksia ja lempeitä ilmoituksia"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7020,6 +8532,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Alerts & Reminders"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ilmoitukset ja muistutukset"
           }
         },
         "ja" : {
@@ -7051,6 +8569,12 @@
             "value" : "Alpine Glow"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alppihohde"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7077,6 +8601,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Choose a background image for the break screen"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Valitse taustakuva taukonäytölle"
           }
         },
         "ja" : {
@@ -7108,6 +8638,12 @@
             "value" : "Choose background image"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Valitse taustakuva"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7135,6 +8671,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Deep Space"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Syvä avaruus"
           }
         },
         "ja" : {
@@ -7166,6 +8708,12 @@
             "value" : "Custom Photo"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Oma kuva"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7193,6 +8741,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Dark Prism"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tumma prisma"
           }
         },
         "ja" : {
@@ -7224,6 +8778,12 @@
             "value" : "Your selection will be used across all upcoming break screens."
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Valintasi on käytössä kaikilla tulevilla taukonäytöillä."
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7251,6 +8811,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Emerald Aurora"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Smaragdiaurora"
           }
         },
         "ja" : {
@@ -7282,6 +8848,12 @@
             "value" : "Preview Full Screen"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Esikatsele koko näytöllä"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7309,6 +8881,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Golden Shore"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kultainen ranta"
           }
         },
         "ja" : {
@@ -7340,6 +8918,12 @@
             "value" : "Live Preview"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Live-esikatselu"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7367,6 +8951,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Minimal"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pelkistetty"
           }
         },
         "ja" : {
@@ -7398,6 +8988,12 @@
             "value" : "Obsidian Silk"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Obsidiaanisilkki"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7425,6 +9021,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Bioluminescent Ocean"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bioluminoiva valtameri"
           }
         },
         "ja" : {
@@ -7456,6 +9058,12 @@
             "value" : "Choose the background appearance for your break screen"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Valitse taukonäytön taustan ulkoasu"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7483,6 +9091,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Wallpaper"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Taustakuva"
           }
         },
         "ja" : {
@@ -7514,6 +9128,12 @@
             "value" : "Solar Corona"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Auringonkorona"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7541,6 +9161,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Break Screen Background"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Taukonäytön tausta"
           }
         },
         "ja" : {
@@ -7572,6 +9198,12 @@
             "value" : "Choose Photo..."
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Valitse kuva…"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7599,6 +9231,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Break duration"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tauon kesto"
           }
         },
         "ja" : {
@@ -7630,6 +9268,12 @@
             "value" : "How long each break lasts"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kuinka kauan kukin tauko kestää"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7657,6 +9301,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Break Layout"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Taukonäytön asettelu"
           }
         },
         "ja" : {
@@ -7688,6 +9338,12 @@
             "value" : "Gentle Bar"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lempeä palkki"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7715,6 +9371,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Title on bottom-left, timer and controls on bottom-right."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Otsikko vasemmassa alakulmassa, ajastin ja painikkeet oikeassa alakulmassa."
           }
         },
         "ja" : {
@@ -7746,6 +9408,12 @@
             "value" : "Horizon"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Horisontti"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7773,6 +9441,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Title and timer displayed in the center of the screen."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Otsikko ja ajastin näytön keskellä."
           }
         },
         "ja" : {
@@ -7804,6 +9478,12 @@
             "value" : "Minimal"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pelkistetty"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7831,6 +9511,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Only the clock, timer, and controls without extra text."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vain kello, ajastin ja painikkeet ilman muuta tekstiä."
           }
         },
         "ja" : {
@@ -7862,6 +9548,12 @@
             "value" : "Choose the appearance of the break screen"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Valitse taukonäytön ulkoasu"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7889,6 +9581,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Layout"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Asettelu"
           }
         },
         "ja" : {
@@ -7920,6 +9618,12 @@
             "value" : "Postponing"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lykkääminen"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7947,6 +9651,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Flexible"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Joustava"
           }
         },
         "ja" : {
@@ -7978,6 +9688,12 @@
             "value" : "Off"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pois"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8002,6 +9718,12 @@
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "+1 min"
+          }
+        },
+        "fi" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "+1 min"
@@ -8036,6 +9758,12 @@
             "value" : "Sound"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ääni"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8063,6 +9791,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Play sound when break starts"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Toista ääni tauon alkaessa"
           }
         },
         "ja" : {
@@ -8094,6 +9828,12 @@
             "value" : "Play the selected sound once when the break screen appears"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Toista valittu ääni kerran, kun taukonäyttö avautuu"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8121,6 +9861,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "End sound"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lopetusääni"
           }
         },
         "ja" : {
@@ -8152,6 +9898,12 @@
             "value" : "Play sound when break ends"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Toista ääni tauon päättyessä"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8179,6 +9931,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Play the selected sound once when the break is completed"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Toista valittu ääni kerran, kun tauko on suoritettu"
           }
         },
         "ja" : {
@@ -8210,6 +9968,12 @@
             "value" : "Off"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pois"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8237,6 +10001,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Start sound"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aloitusääni"
           }
         },
         "ja" : {
@@ -8268,6 +10038,12 @@
             "value" : "Choose sounds to play when breaks start and end"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Valitse äänet tauon alkuun ja loppuun"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8295,6 +10071,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Break Sound"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tauon ääni"
           }
         },
         "ja" : {
@@ -8326,6 +10108,12 @@
             "value" : "Countdown Style"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ajastimen tyyli"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8353,6 +10141,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Pause"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keskeytä"
           }
         },
         "ja" : {
@@ -8384,6 +10178,12 @@
             "value" : "Play"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Toista"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8413,6 +10213,12 @@
             "value" : "Numeric"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Numerot"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8437,6 +10243,12 @@
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tamga"
+          }
+        },
+        "fi" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Tamga"
@@ -8471,6 +10283,12 @@
             "value" : "App Categories"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sovellusluokat"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8498,6 +10316,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Specify which app belongs to which focus category"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Määritä, mikä sovellus kuuluu mihinkin keskittymisluokkaan"
           }
         },
         "ja" : {
@@ -8529,6 +10353,12 @@
             "value" : "Categories"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Luokat"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8556,6 +10386,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "This setting will be available soon."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tämä asetus tulee pian saataville."
           }
         },
         "ja" : {
@@ -8586,6 +10422,12 @@
             "value" : "Also show the app in the Dock while it is running. When off, it runs only in the menu bar."
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Näytä sovellus myös Dockissa sen ollessa käynnissä. Kun asetus on pois, sovellus toimii vain valikkorivillä."
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8614,6 +10456,12 @@
             "value" : "Show in Dock"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Näytä Dockissa"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8637,6 +10485,12 @@
     "settings.dock.section" : {
       "localizations" : {
         "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dock"
+          }
+        },
+        "fi" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Dock"
@@ -8670,6 +10524,12 @@
             "value" : "Custom"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Oma"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8697,6 +10557,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Minutes"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Minuuttia"
           }
         },
         "ja" : {
@@ -8728,6 +10594,12 @@
             "value" : "Seconds"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sekuntia"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8755,6 +10627,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Focus"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keskittyminen"
           }
         },
         "ja" : {
@@ -8786,6 +10664,12 @@
             "value" : "Customize the break screen design"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mukauta taukonäytön ulkoasua"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8813,6 +10697,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Break Appearance"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Taukonäytön ulkoasu"
           }
         },
         "ja" : {
@@ -8844,6 +10734,12 @@
             "value" : "Focus Duration"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keskittymisen kesto"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8871,6 +10767,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Duration of each focus session"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kunkin keskittymisistunnon kesto"
           }
         },
         "ja" : {
@@ -8902,6 +10804,12 @@
             "value" : "General"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yleiset"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8929,6 +10837,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Pause the focus timer when you leave your Mac."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keskeytä keskittymisajastin, kun poistut Macilta."
           }
         },
         "ja" : {
@@ -8960,6 +10874,12 @@
             "value" : "Detect idle time"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tunnista joutilaisuus"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8987,6 +10907,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Idle Detection"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Joutilaisuuden tunnistus"
           }
         },
         "ja" : {
@@ -9018,6 +10944,12 @@
             "value" : "Idle threshold"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Joutilaisuuden raja"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -9045,6 +10977,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "How long without activity before idle is detected"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kuinka kauan ilman toimintaa ennen kuin joutilaisuus tunnistetaan"
           }
         },
         "ja" : {
@@ -9076,6 +11014,12 @@
             "value" : "Language"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kieli"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -9103,6 +11047,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "System Default"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Järjestelmän oletus"
           }
         },
         "ja" : {
@@ -9134,6 +11084,12 @@
             "value" : "Language"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kieli"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -9161,6 +11117,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Take a longer break after several short breaks"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pidä pidempi tauko usean lyhyen tauon jälkeen"
           }
         },
         "ja" : {
@@ -9192,6 +11154,12 @@
             "value" : "Long break duration"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pitkän tauon kesto"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -9219,6 +11187,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "How long the long break lasts"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kuinka kauan pitkä tauko kestää"
           }
         },
         "ja" : {
@@ -9250,6 +11224,12 @@
             "value" : "Enable long breaks"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ota pitkät tauot käyttöön"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -9277,6 +11257,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Long break frequency"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pitkien taukojen tiheys"
           }
         },
         "ja" : {
@@ -9308,6 +11294,12 @@
             "value" : "How many scheduled breaks between long breaks"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kuinka monta taukoa pitkien taukojen välissä"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -9335,6 +11327,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Long Breaks"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pitkät tauot"
           }
         },
         "ja" : {
@@ -9366,6 +11364,12 @@
             "value" : "Silently postpone scheduled breaks while microphone or camera is in use. Audio and video are never recorded."
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lykkää taukoja hiljaisesti, kun mikrofoni tai kamera on käytössä. Ääntä ja kuvaa ei koskaan tallenneta."
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -9393,6 +11397,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Pause breaks during meetings"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keskeytä tauot kokousten ajaksi"
           }
         },
         "ja" : {
@@ -9424,6 +11434,12 @@
             "value" : "Briefly show a silent pause icon when Meeting Protection pauses the timer."
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Näytä hetken hiljainen keskeytyskuvake, kun Kokoussuoja keskeyttää ajastimen."
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -9451,6 +11467,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Show pause icon beside cursor"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Näytä keskeytyskuvake kohdistimen vieressä"
           }
         },
         "ja" : {
@@ -9482,6 +11504,12 @@
             "value" : "Meeting Protection"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kokoussuoja"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -9509,6 +11537,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Show only the remaining minutes without a unit."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Näytä vain jäljellä olevat minuutit ilman yksikköä."
           }
         },
         "ja" : {
@@ -9540,6 +11574,12 @@
             "value" : "Number only"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vain luku"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -9567,6 +11607,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Show the Kaskas icon alongside the remaining minutes without a unit."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Näytä Kaskas-kuvake jäljellä olevien minuuttien vieressä ilman yksikköä."
           }
         },
         "ja" : {
@@ -9598,6 +11644,12 @@
             "value" : "Icon and number"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kuvake ja luku"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -9625,6 +11677,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Show the Kaskas icon alongside the countdown."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Näytä Kaskas-kuvake ajastimen vieressä."
           }
         },
         "ja" : {
@@ -9656,6 +11714,12 @@
             "value" : "Icon and timer"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kuvake ja ajastin"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -9683,6 +11747,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Show only the Kaskas icon."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Näytä vain Kaskas-kuvake."
           }
         },
         "ja" : {
@@ -9714,6 +11784,12 @@
             "value" : "Icon only"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vain kuvake"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -9741,6 +11817,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Not selected"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ei valittu"
           }
         },
         "ja" : {
@@ -9772,6 +11854,12 @@
             "value" : "Preview"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Esikatsele"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -9799,6 +11887,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Selected"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Valittu"
           }
         },
         "ja" : {
@@ -9830,6 +11924,12 @@
             "value" : "Choose what appears in the menu bar at the top of your screen."
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Valitse, mitä näkyy näytön yläreunan valikkorivillä."
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -9857,6 +11957,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Show only the countdown."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Näytä vain ajastin."
           }
         },
         "ja" : {
@@ -9888,6 +11994,12 @@
             "value" : "Timer only"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vain ajastin"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -9915,6 +12027,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Menu Bar"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Valikkorivi"
           }
         },
         "ja" : {
@@ -9946,6 +12064,12 @@
             "value" : "Blue"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sininen"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -9973,6 +12097,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Lavender"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Laventeli"
           }
         },
         "ja" : {
@@ -10004,6 +12134,12 @@
             "value" : "Mint"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Minttu"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -10031,6 +12167,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Peach"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Persikka"
           }
         },
         "ja" : {
@@ -10062,6 +12204,12 @@
             "value" : "Pink"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pinkki"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -10089,6 +12237,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Rainbow"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sateenkaari"
           }
         },
         "ja" : {
@@ -10120,6 +12274,12 @@
             "value" : "White"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Valkoinen"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -10147,6 +12307,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Yellow"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keltainen"
           }
         },
         "ja" : {
@@ -10178,6 +12344,12 @@
             "value" : "Choose and preview the flame appearance and color"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Valitse ja esikatsele liekin ulkoasu ja väri"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -10205,6 +12377,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Mascot"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Maskotti"
           }
         },
         "ja" : {
@@ -10236,6 +12414,12 @@
             "value" : "Give your eyes a short break while working"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anna silmillesi lyhyt tauko työskentelyn lomassa"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -10263,6 +12447,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Micro-Break Reminder"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mikrotaukomuistutus"
           }
         },
         "ja" : {
@@ -10294,6 +12484,12 @@
             "value" : "Mascot"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Maskotti"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -10321,6 +12517,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Micro-Break Design"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mikrotauon ulkoasu"
           }
         },
         "ja" : {
@@ -10352,6 +12554,12 @@
             "value" : "Flame beside cursor"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Liekki kohdistimen vieressä"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -10379,6 +12587,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "A small flame that only blinks beside your cursor"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pieni liekki, joka vain vilkkuu kohdistimesi vieressä"
           }
         },
         "ja" : {
@@ -10410,6 +12624,12 @@
             "value" : "Mascot"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Maskotti"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -10437,6 +12657,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Show the animated mascot on a dimmed screen"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Näytä animoitu maskotti himmennetyllä näytöllä"
           }
         },
         "ja" : {
@@ -10468,6 +12694,12 @@
             "value" : "Appearance"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ulkoasu"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -10495,6 +12727,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Flame"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Liekki"
           }
         },
         "ja" : {
@@ -10526,6 +12764,12 @@
             "value" : "Flame with Glasses"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Liekki silmälaseilla"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -10553,6 +12797,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Micro-breaks are off"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mikrotauot ovat pois päältä"
           }
         },
         "ja" : {
@@ -10584,6 +12834,12 @@
             "value" : "Micro-Breaks"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mikrotauot"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -10611,6 +12867,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Allow skipping"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Salli ohittaminen"
           }
         },
         "ja" : {
@@ -10642,6 +12904,12 @@
             "value" : "Dismiss the mascot reminder with Skip or Esc."
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sulje maskottimuistutus painikkeella Ohita tai Esc."
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -10669,6 +12937,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Changes apply to the next focus cycle without interrupting your current session."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Muutokset tulevat voimaan seuraavassa keskittymisjaksossa keskeyttämättä nykyistä istuntoa."
           }
         },
         "ja" : {
@@ -10700,6 +12974,12 @@
             "value" : "Add application…"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lisää sovellus…"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -10727,6 +13007,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Also detect camera use"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tunnista myös kameran käyttö"
           }
         },
         "ja" : {
@@ -10758,6 +13044,12 @@
             "value" : "Coming soon"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tulossa pian"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -10785,6 +13077,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Cursor effect"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kohdistintehoste"
           }
         },
         "ja" : {
@@ -10816,6 +13114,12 @@
             "value" : "Devices allowed to trigger detection"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Laitteet, jotka saavat laukaista tunnistuksen"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -10843,6 +13147,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Done"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Valmis"
           }
         },
         "ja" : {
@@ -10874,6 +13184,12 @@
             "value" : "Excluded applications"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pois jätetyt sovellukset"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -10901,6 +13217,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Choose a valid application."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Valitse kelvollinen sovellus."
           }
         },
         "ja" : {
@@ -10932,6 +13254,12 @@
             "value" : "Microphone detection is used by default. Camera use can also come from apps outside meetings. Audio and video are never recorded."
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Oletuksena käytetään mikrofonin tunnistusta. Kameran käyttö voi tulla myös muista kuin kokoussovelluksista. Ääntä ja kuvaa ei koskaan tallenneta."
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -10959,6 +13287,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Detected using microphone activity"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tunnistettu mikrofonin toiminnasta"
           }
         },
         "ja" : {
@@ -10990,6 +13324,12 @@
             "value" : "During calls and meetings"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Puheluiden ja kokousten aikana"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -11017,6 +13357,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Pause breaks while your microphone or camera is in use."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keskeytä tauot, kun mikrofonisi tai kamera on käytössä."
           }
         },
         "ja" : {
@@ -11048,6 +13394,12 @@
             "value" : "Off"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pois"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -11075,6 +13427,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "On"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Päällä"
           }
         },
         "ja" : {
@@ -11106,6 +13464,12 @@
             "value" : "Detection options…"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tunnistuksen asetukset…"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -11133,6 +13497,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Remove exclusion"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Poista poikkeus"
           }
         },
         "ja" : {
@@ -11164,6 +13534,12 @@
             "value" : "Automatic Pause"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Automaattinen tauko"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -11191,6 +13567,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Choose when to pause reminders. Hover over the bell to preview the cursor effect."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Valitse, milloin muistutukset keskeytetään. Vie hiiri kellon päälle esikatsellaksesi kohdistintehostetta."
           }
         },
         "ja" : {
@@ -11221,6 +13603,12 @@
             "value" : "Delays your break until you finish typing."
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Viivästyttää taukoa, kunnes lopetat kirjoittamisen."
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -11247,6 +13635,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Pause while typing"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keskeytä kirjoittaessa"
           }
         },
         "ja" : {
@@ -11278,6 +13672,12 @@
             "value" : "Pauses reminders while video plays in a supported foreground browser"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keskeyttää muistutukset, kun video toistuu tuetussa selaimessa etualalla"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -11305,6 +13705,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "During video playback"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Videotoiston aikana"
           }
         },
         "ja" : {
@@ -11336,6 +13742,12 @@
             "value" : "Keep breaks from interrupting your viewing."
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Estä taukoja keskeyttämästä katseluasi."
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -11363,6 +13775,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Detects video playback in foreground Safari, Chrome, Edge, Brave, Arc, Opera and Chromium. Audio-only playback does not trigger a pause. Safari videos that do not emit a display-sleep signal (such as looping Shorts) and other players are currently excluded."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tunnistaa videotoiston etualalla olevissa Safarissa, Chromessa, Edgessä, Bravessa, Arcissa, Operassa ja Chromiumissa. Pelkkä äänentoisto ei keskeytä. Safarin videot, jotka eivät lähetä näytön nukkumissignaalia (kuten loopitetut Shorts-videot), ja muut soittimet jäävät toistaiseksi tunnistuksen ulkopuolelle."
           }
         },
         "ja" : {
@@ -11394,6 +13812,12 @@
             "value" : "Video Protection"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Videosuoja"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -11421,6 +13845,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Include virtual microphones"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sisällytä virtuaalimikrofonit"
           }
         },
         "ja" : {
@@ -11452,6 +13882,12 @@
             "value" : "Micro-break interval"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mikrotaukojen väli"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -11479,6 +13915,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Time between micro-break reminders"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aika mikrotaukomuistutusten välillä"
           }
         },
         "ja" : {
@@ -11510,6 +13952,12 @@
             "value" : "Break Schedule"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Taukoaikataulu"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -11537,6 +13985,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Alerts"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ilmoitukset"
           }
         },
         "ja" : {
@@ -11568,6 +14022,12 @@
             "value" : "Categories"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Luokat"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -11595,6 +14055,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Dashboard"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Koontinäkymä"
           }
         },
         "ja" : {
@@ -11626,6 +14092,12 @@
             "value" : "Developer"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kehittäjä"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -11653,6 +14125,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Focus"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keskittyminen"
           }
         },
         "ja" : {
@@ -11684,6 +14162,12 @@
             "value" : "General"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yleiset"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -11711,6 +14195,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Notifications"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ilmoitukset"
           }
         },
         "ja" : {
@@ -11742,6 +14232,12 @@
             "value" : "Statistics"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tilastot"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -11769,6 +14265,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Snooze duration"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lykkäyksen kesto"
           }
         },
         "ja" : {
@@ -11800,6 +14302,12 @@
             "value" : "How long to wait before reminding again"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kuinka kauan odotetaan ennen uutta muistutusta"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -11827,6 +14335,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Allow Kaskas in System Settings → Login Items to enable automatic startup."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Salli Kaskas kohdassa Järjestelmäasetukset → Kirjautumiskohteet, niin automaattinen käynnistys toimii."
           }
         },
         "ja" : {
@@ -11858,6 +14372,12 @@
             "value" : "Kaskas starts automatically when you log in to your Mac."
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kaskas käynnistyy automaattisesti, kun kirjaudut Macillesi."
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -11885,6 +14405,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Launch at login"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Käynnistä kirjautuessa"
           }
         },
         "ja" : {
@@ -11916,6 +14442,12 @@
             "value" : "Couldn’t change automatic startup. Please try again."
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Automaattista käynnistystä ei voitu muuttaa. Yritä uudelleen."
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -11943,6 +14475,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Open Login Items"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Avaa kirjautumiskohteet"
           }
         },
         "ja" : {
@@ -11974,6 +14512,12 @@
             "value" : "Startup"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Käynnistys"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -12001,6 +14545,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Status"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tila"
           }
         },
         "ja" : {
@@ -12032,6 +14582,12 @@
             "value" : "Ready"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Valmis"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -12059,6 +14615,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Dark"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tumma"
           }
         },
         "ja" : {
@@ -12090,6 +14652,12 @@
             "value" : "Light"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vaalea"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -12117,6 +14685,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Theme"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Teema"
           }
         },
         "ja" : {
@@ -12148,6 +14722,12 @@
             "value" : "System"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Järjestelmä"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -12175,6 +14755,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Theme"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Teema"
           }
         },
         "ja" : {
@@ -12206,6 +14792,12 @@
             "value" : "Could not save image"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kuvan tallennus ei onnistunut"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -12235,6 +14827,12 @@
             "value" : "Your previous background was kept. Make sure the file is readable and there is enough disk space, then try again."
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aiempi tausta säilytettiin. Varmista, että tiedosto on luettavissa ja levyllä on tarpeeksi tilaa, ja yritä uudelleen."
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -12261,6 +14859,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Minimize"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pienennä"
           }
         },
         "ja" : {
@@ -12292,6 +14896,12 @@
             "value" : "Time by App"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aika sovelluksittain"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -12319,6 +14929,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Day"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Päivä"
           }
         },
         "ja" : {
@@ -12350,6 +14966,12 @@
             "value" : "Hours"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tunnit"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -12377,6 +14999,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Month"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kuukausi"
           }
         },
         "ja" : {
@@ -12408,6 +15036,12 @@
             "value" : "Time by Category"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aika luokittain"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -12435,6 +15069,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Select date"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Valitse päivä"
           }
         },
         "ja" : {
@@ -12466,6 +15106,12 @@
             "value" : "Monthly totals for each activity"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kuukausisummat toiminnoittain"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -12493,6 +15139,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Study, break, and pause durations"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opiskelu-, tauko- ja keskeytysajat"
           }
         },
         "ja" : {
@@ -12524,6 +15176,12 @@
             "value" : "Time Distribution"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aikajakauma"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -12551,6 +15209,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Duration"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kesto"
           }
         },
         "ja" : {
@@ -12582,6 +15246,12 @@
             "value" : "Kaskas started recording time from this version."
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kaskas alkoi tallentaa aikaa tästä versiosta lähtien."
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -12609,6 +15279,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Daily average"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Päiväkeskiarvo"
           }
         },
         "ja" : {
@@ -12640,6 +15316,12 @@
             "value" : "Daily average focus time for each hour across the selected 30 days"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keskimääräinen keskittymisaika tunneittain valituilta 30 päivältä"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -12667,6 +15349,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Daily"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Päivittäin"
           }
         },
         "ja" : {
@@ -12698,6 +15386,12 @@
             "value" : "No focus during this hour"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ei keskittymistä tällä tunnilla"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -12725,6 +15419,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "When you focused throughout the day"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Milloin keskittyit päivän aikana"
           }
         },
         "ja" : {
@@ -12756,6 +15456,12 @@
             "value" : "Hourly Focus"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keskittyminen tunneittain"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -12783,6 +15489,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "7 Days"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "7 päivää"
           }
         },
         "ja" : {
@@ -12814,6 +15526,12 @@
             "value" : "Break"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tauko"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -12841,6 +15559,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Asleep"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nukkumassa"
           }
         },
         "ja" : {
@@ -12872,6 +15596,12 @@
             "value" : "Paused"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keskeytetty"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -12899,6 +15629,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Meeting"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kokous"
           }
         },
         "ja" : {
@@ -12930,6 +15666,12 @@
             "value" : "Study"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opiskelu"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -12957,6 +15699,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Next period"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Seuraava jakso"
           }
         },
         "ja" : {
@@ -12988,6 +15736,12 @@
             "value" : "Next year"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ensi vuosi"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -13015,6 +15769,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Period"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jakso"
           }
         },
         "ja" : {
@@ -13046,6 +15806,12 @@
             "value" : "Weekly"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Viikoittain"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -13073,6 +15839,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Monthly"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kuukausittain"
           }
         },
         "ja" : {
@@ -13104,6 +15876,12 @@
             "value" : "Yearly"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vuosittain"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -13131,6 +15909,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Previous period"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Edellinen jakso"
           }
         },
         "ja" : {
@@ -13162,6 +15946,12 @@
             "value" : "Previous year"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Edellinen vuosi"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -13189,6 +15979,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Activity history cannot be read or saved right now."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Toimintahistoriaa ei voi juuri nyt lukea tai tallentaa."
           }
         },
         "ja" : {
@@ -13220,6 +16016,12 @@
             "value" : "Today's study rhythm and activities"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tämän päivän opiskelurytmi ja toiminnot"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -13247,6 +16049,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Study and break time in the selected date range"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opiskelu- ja taukoaika valitulla aikavälillä"
           }
         },
         "ja" : {
@@ -13278,6 +16086,12 @@
             "value" : "Period Summary"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jakson yhteenveto"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -13305,6 +16119,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Statistics"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tilastot"
           }
         },
         "ja" : {
@@ -13336,6 +16156,12 @@
             "value" : "Daily Summary"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Päivän yhteenveto"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -13363,6 +16189,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Total"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yhteensä"
           }
         },
         "ja" : {
@@ -13394,6 +16226,12 @@
             "value" : "Weekly average"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Viikkokeskiarvo"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -13421,6 +16259,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Hourly study time compared with the previous day"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opiskeluaika tunneittain verrattuna edelliseen päivään"
           }
         },
         "ja" : {
@@ -13452,6 +16296,12 @@
             "value" : "Monthly study totals"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kuukausittaiset opiskelumäärät"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -13479,6 +16329,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Daily study time and weekly average"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Päivittäinen opiskeluaika ja viikkokeskiarvo"
           }
         },
         "ja" : {
@@ -13510,6 +16366,12 @@
             "value" : "Study Trend"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opiskelun kehitys"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -13537,6 +16399,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Next page"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Seuraava sivu"
           }
         },
         "ja" : {
@@ -13568,6 +16436,12 @@
             "value" : "Page"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sivu"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -13595,6 +16469,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Previous page"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Edellinen sivu"
           }
         },
         "ja" : {
@@ -13626,6 +16506,12 @@
             "value" : "%d hours focused"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%d tuntia keskittymistä"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -13653,6 +16539,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "%1$d hours %2$d minutes focused"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$d tuntia %2$d minuuttia keskittymistä"
           }
         },
         "ja" : {
@@ -13684,6 +16576,12 @@
             "value" : "%d minutes focused"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%d minuuttia keskittymistä"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -13711,6 +16609,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Less"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vähemmän"
           }
         },
         "ja" : {
@@ -13742,6 +16646,12 @@
             "value" : "More"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enemmän"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -13769,6 +16679,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Year-round study pattern"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opiskelun vuosirytmi"
           }
         },
         "ja" : {
@@ -13800,6 +16716,12 @@
             "value" : "Yearly Activity"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vuositoiminta"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -13829,6 +16751,12 @@
             "value" : "Reset All Custom Rules"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Palauta kaikki mukautetut säännöt"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -13849,6 +16777,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Collapse All"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kutista kaikki"
           }
         },
         "ja" : {
@@ -13873,6 +16807,12 @@
             "value" : "Expand All"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Laajenna kaikki"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -13893,6 +16833,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Show All"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Näytä kaikki"
           }
         },
         "ja" : {
@@ -13923,6 +16869,12 @@
             "value" : "Select All"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Valitse kaikki"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -13951,6 +16903,12 @@
             "value" : "Search apps"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hae sovelluksia"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -13974,6 +16932,12 @@
             "value" : "Reset to Defaults"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Palauta oletukset"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -13994,6 +16958,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Are you sure you want to reset to defaults?"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Haluatko varmasti palauttaa oletukset?"
           }
         },
         "ja" : {
@@ -14019,6 +16989,12 @@
             "value" : "Cancel"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Peruuta"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -14037,6 +17013,12 @@
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "+15 min"
+          }
+        },
+        "fi" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "+15 min"
@@ -14071,6 +17053,12 @@
             "value" : "+5 min"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "+5 min"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -14095,6 +17083,12 @@
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "+1 min"
+          }
+        },
+        "fi" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "+1 min"
@@ -14129,6 +17123,12 @@
             "value" : "Skip"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ohita"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -14156,6 +17156,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Start"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aloita"
           }
         },
         "ja" : {
@@ -14187,6 +17193,12 @@
             "value" : "Step away from the screen and rest your eyes"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Siirry pois näytöltä ja lepää silmiäsi"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -14214,6 +17226,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Break starting soon"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tauko alkaa pian"
           }
         },
         "ja" : {
@@ -14244,6 +17262,12 @@
             "value" : "Typing…"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kirjoitat…"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -14272,6 +17296,12 @@
             "value" : "Countdown paused while you type"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ajastin keskeytetty kirjoittaessasi"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -14298,6 +17328,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Paste"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Liitä"
           }
         },
         "ja" : {
@@ -14329,6 +17365,12 @@
             "value" : "Add New Category"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lisää uusi luokka"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -14352,6 +17394,12 @@
             "value" : "Add New Rule"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lisää uusi sääntö"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -14372,6 +17420,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Redo"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tee uudelleen"
           }
         },
         "ja" : {
@@ -14402,6 +17456,12 @@
             "value" : "Scanning installed apps..."
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Etsitään asennettuja sovelluksia…"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -14423,6 +17483,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Select Installed Apps"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Valitse asennetut sovellukset"
           }
         },
         "ja" : {
@@ -14448,6 +17514,12 @@
             "value" : "Select Installed App"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Valitse asennettu sovellus"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -14468,6 +17540,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Zero minutes"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nolla minuuttia"
           }
         },
         "ja" : {
