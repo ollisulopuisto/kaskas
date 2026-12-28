@@ -90,6 +90,7 @@ struct MeetingActivityMonitorTests {
         hardware.state.withLock { $0.active = true }
         monitor.start { newChanges.append($0) }
         try await waitUntil { newChanges == [true] }
+        try await Task.sleep(for: .milliseconds(200))
         let probes = hardware.snapshot.probes
         let discoveries = hardware.snapshot.discoveries
         for _ in 0..<100 { oldCallback(true) }
@@ -115,6 +116,7 @@ struct MeetingActivityMonitorTests {
         let discoveries = hardware.snapshot.discoveries
         let probes = hardware.snapshot.probes
         try await waitUntil { hardware.snapshot.probes >= probes + 2 }
+        try await Task.sleep(for: .milliseconds(200))
         #expect(hardware.snapshot.discoveries == discoveries)
         monitor.stop()
         try await waitUntil { hardware.snapshot.stops == 1 }
@@ -130,6 +132,7 @@ struct MeetingActivityMonitorTests {
         monitor = nil
         #expect(weakMonitor == nil)
         try await waitUntil { hardware.snapshot.stops == 1 }
+        try await waitUntil { hardware.snapshot.callback == nil }
         #expect(hardware.snapshot.callback == nil)
         #expect(hardware.snapshot.allOperationsOffMain)
     }
@@ -139,7 +142,8 @@ struct MeetingActivityMonitorTests {
     }
 
     private func waitUntil(_ condition: () -> Bool) async throws {
-        let deadline = ContinuousClock.now.advanced(by: .seconds(3))
+        // The CI runner runs 48 suites at once, so timers that take milliseconds locally can slip by seconds.
+        let deadline = ContinuousClock.now.advanced(by: .seconds(10))
         while !condition(), ContinuousClock.now < deadline {
             try await Task.sleep(for: .milliseconds(5))
         }
