@@ -21,6 +21,15 @@ jobs:
           sw_vers
           ls -d /Applications/Xcode*.app || true
 
+      - name: Select the toolchain
+        run: |
+          # The default Xcode on this image crashes in the Swift optimizer on the app's break-window view,
+          # so pin the newest 26.1 install the image carries instead.
+          PICK=$(ls -d /Applications/Xcode_26.1*.app 2>/dev/null | sort -V | tail -1)
+          if [ -n "$PICK" ]; then sudo xcode-select -s "$PICK"; fi
+          xcode-select -p
+          xcodebuild -version
+
       - name: Build the app without signing
         run: |
           set -o pipefail
