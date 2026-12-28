@@ -84,6 +84,7 @@ jobs:
             -project Kaskas.xcodeproj \
             -scheme Kaskas \
             -destination 'platform=macOS' \
+            -parallel-testing-enabled NO \
             -derivedDataPath build-tests \
             -resultBundlePath TestResults.xcresult \
             CODE_SIGNING_ALLOWED=NO > test.log 2>&1 || status=$?
