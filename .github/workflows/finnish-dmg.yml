@@ -51,6 +51,17 @@ jobs:
           codesign --verify --deep --strict --verbose=2 "$APP"
           codesign -dv --entitlements - "$APP" 2>&1 | head -20
 
+      - name: Check the app carries the Finnish localization
+        run: |
+          APP="build/Build/Products/Release/Kaskas.app"
+          echo "Localizations in the bundle:"
+          ls "$APP/Contents/Resources" | grep -i '\.lproj$' | sort || true
+          if [ ! -d "$APP/Contents/Resources/fi.lproj" ]; then
+            echo "::error::fi.lproj is missing from the built app"
+            exit 1
+          fi
+          ls "$APP/Contents/Resources/fi.lproj"
+
       - name: Make the DMG
         run: |
           mkdir -p dist
@@ -68,13 +79,27 @@ jobs:
 
       - name: Run the test suite
         run: |
-          set -o pipefail
+          status=0
           xcodebuild test \
             -project Kaskas.xcodeproj \
             -scheme Kaskas \
             -destination 'platform=macOS' \
             -derivedDataPath build-tests \
-            CODE_SIGNING_ALLOWED=NO | tail -40
+            -resultBundlePath TestResults.xcresult \
+            CODE_SIGNING_ALLOWED=NO > test.log 2>&1 || status=$?
+          echo "--- failures"
+          grep -nE '✘|Expectation failed|recorded an issue|error:' test.log | head -80 || true
+          echo "--- tail"
+          tail -30 test.log
+          exit "$status"
+
+      - name: Upload the test results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: test-results
+          path: TestResults.xcresult
+          if-no-files-found: warn
 
   publish:
     needs: dmg
