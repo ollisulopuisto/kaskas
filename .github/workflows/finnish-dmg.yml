@@ -71,7 +71,7 @@ jobs:
           ls -lh Kaskas-fi.dmg
 
       - name: Upload the DMG
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: Kaskas-fi-dmg
           path: Kaskas-fi.dmg
@@ -79,6 +79,7 @@ jobs:
 
       - name: Run the test suite
         run: |
+          rm -rf TestResults.xcresult
           status=0
           xcodebuild test \
             -project Kaskas.xcodeproj \
@@ -96,10 +97,12 @@ jobs:
 
       - name: Upload the test results
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: test-results
-          path: TestResults.xcresult
+          path: |
+            TestResults.xcresult
+            test.log
           if-no-files-found: warn
 
   publish:
@@ -110,7 +113,7 @@ jobs:
       contents: write
     steps:
       - name: Download the DMG
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: Kaskas-fi-dmg
 
