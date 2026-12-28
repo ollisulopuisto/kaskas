@@ -11,14 +11,15 @@ permissions:
 
 jobs:
   dmg:
-    runs-on: macos-15
+    runs-on: macos-26
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
       - name: Show toolchain
         run: |
           xcodebuild -version
           sw_vers
+          ls -d /Applications/Xcode*.app || true
 
       - name: Build the app without signing
         run: |
