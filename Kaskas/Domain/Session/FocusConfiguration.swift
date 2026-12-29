@@ -203,6 +203,7 @@ enum AppLanguage: String, Codable, CaseIterable, Identifiable, Sendable {
     case turkish = "tr"
     case japanese = "ja"
     case simplifiedChinese = "zh-Hans"
+    case finnish = "fi"
 
     var id: Self { self }
 
@@ -211,7 +212,7 @@ enum AppLanguage: String, Codable, CaseIterable, Identifiable, Sendable {
         case .system:
             let preferred = Locale.preferredLanguages.first ?? Locale.current.language.languageCode?.identifier ?? "en"
             return Self.supportedIdentifier(for: preferred)
-        case .english, .turkish, .japanese, .simplifiedChinese:
+        case .english, .turkish, .japanese, .simplifiedChinese, .finnish:
             return rawValue
         }
     }
@@ -221,6 +222,7 @@ enum AppLanguage: String, Codable, CaseIterable, Identifiable, Sendable {
         if normalized.hasPrefix("tr") { return "tr" }
         if normalized.hasPrefix("ja") { return "ja" }
         if normalized.hasPrefix("zh") { return "zh-Hans" }
+        if normalized == "fi" || normalized.hasPrefix("fi-") || normalized.hasPrefix("fi_") { return "fi" }
         return "en"
     }
 
@@ -247,6 +249,8 @@ enum AppLanguage: String, Codable, CaseIterable, Identifiable, Sendable {
             return "日本語"
         case .simplifiedChinese:
             return "简体中文"
+        case .finnish:
+            return "Suomi"
         }
     }
 

@@ -374,7 +374,7 @@ final class SessionController {
             switch configuration.appLanguage {
             case .system:
                 UserDefaults.standard.removeObject(forKey: "AppleLanguages")
-            case .english, .turkish, .japanese, .simplifiedChinese:
+            case .english, .turkish, .japanese, .simplifiedChinese, .finnish:
                 UserDefaults.standard.set([configuration.appLanguage.rawValue], forKey: "AppleLanguages")
             }
             AppLanguage.currentLocale = configuration.appLanguage.locale

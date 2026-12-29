@@ -1,0 +1,128 @@
+name: Finnish DMG
+
+on:
+  push:
+    branches:
+      - add-finnish-localization
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  dmg:
+    runs-on: macos-26
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Show toolchain
+        run: |
+          xcodebuild -version
+          sw_vers
+          ls -d /Applications/Xcode*.app || true
+
+      - name: Select the toolchain
+        run: |
+          # The default Xcode on this image crashes in the Swift optimizer on the app's break-window view,
+          # so pin the newest 26.1 install the image carries instead.
+          PICK=$(ls -d /Applications/Xcode_26.1*.app 2>/dev/null | sort -V | tail -1)
+          if [ -n "$PICK" ]; then sudo xcode-select -s "$PICK"; fi
+          xcode-select -p
+          xcodebuild -version
+
+      - name: Build the app without signing
+        run: |
+          set -o pipefail
+          xcodebuild \
+            -project Kaskas.xcodeproj \
+            -scheme Kaskas \
+            -configuration Release \
+            -derivedDataPath build \
+            -destination 'generic/platform=macOS' \
+            CODE_SIGNING_ALLOWED=NO \
+            build | tail -40
+
+      - name: Sign ad-hoc with the sandbox entitlements
+        run: |
+          APP="build/Build/Products/Release/Kaskas.app"
+          test -d "$APP"
+          find "$APP/Contents/MacOS" -maxdepth 1 -type f -name '*.dylib' -exec codesign --force --sign - {} +
+          codesign --force --sign - --entitlements Kaskas/Kaskas.entitlements "$APP"
+          codesign --verify --deep --strict --verbose=2 "$APP"
+          codesign -dv --entitlements - "$APP" 2>&1 | head -20
+
+      - name: Check the app carries the Finnish localization
+        run: |
+          APP="build/Build/Products/Release/Kaskas.app"
+          echo "Localizations in the bundle:"
+          ls "$APP/Contents/Resources" | grep -i '\.lproj$' | sort || true
+          if [ ! -d "$APP/Contents/Resources/fi.lproj" ]; then
+            echo "::error::fi.lproj is missing from the built app"
+            exit 1
+          fi
+          ls "$APP/Contents/Resources/fi.lproj"
+
+      - name: Make the DMG
+        run: |
+          mkdir -p dist
+          cp -R "build/Build/Products/Release/Kaskas.app" dist/
+          ln -s /Applications dist/Applications
+          hdiutil create -volname Kaskas -srcfolder dist -ov -format UDZO Kaskas-fi.dmg
+          ls -lh Kaskas-fi.dmg
+
+      - name: Upload the DMG
+        uses: actions/upload-artifact@v7
+        with:
+          name: Kaskas-fi-dmg
+          path: Kaskas-fi.dmg
+          if-no-files-found: error
+
+      - name: Run the test suite
+        run: |
+          rm -rf TestResults.xcresult
+          status=0
+          xcodebuild test \
+            -project Kaskas.xcodeproj \
+            -scheme Kaskas \
+            -destination 'platform=macOS' \
+            -parallel-testing-enabled NO \
+            -derivedDataPath build-tests \
+            -resultBundlePath TestResults.xcresult \
+            CODE_SIGNING_ALLOWED=NO > test.log 2>&1 || status=$?
+          echo "--- failures"
+          grep -nE '✘|Expectation failed|recorded an issue|error:' test.log | head -80 || true
+          echo "--- tail"
+          tail -30 test.log
+          exit "$status"
+
+      - name: Upload the test results
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: test-results
+          path: |
+            TestResults.xcresult
+            test.log
+          if-no-files-found: warn
+
+  publish:
+    needs: dmg
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Download the DMG
+        uses: actions/download-artifact@v8
+        with:
+          name: Kaskas-fi-dmg
+
+      - name: Publish a prerelease so it can be downloaded without signing in
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release create "fi-preview-${{ github.run_number }}" Kaskas-fi.dmg \
+            --repo "${{ github.repository }}" \
+            --prerelease \
+            --title "Finnish preview ${{ github.run_number }}" \
+            --notes "Ad-hoc signed build of the Finnish localization branch. First launch: right-click the app and choose Open, or allow it in System Settings, Privacy & Security."
